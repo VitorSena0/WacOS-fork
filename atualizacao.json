@@ -1,0 +1,16 @@
+{
+  "tag_name": "build-70",
+  "name": "build-70",
+  "published_at": "2026-12-14T03:02:47Z",
+  "html_url": "https://gitlab.com/renzyx/WacOS/-/tree/downloads",
+  "commit": "9faaae2215232dcf897b621eb28cb6947f246059",
+  "body": "- 106 community pull requests from 25 contributors.\n- Focus in the menu bar, a battery glass panel, Google Calendar sync and named timers in Clock.\n- Every interface text translated in all 14 languages, plus Traditional Chinese.\n- Alt+F4 on the desktop no longer hides the icons; the Island gear no longer crashes.\n- Borderless fullscreen games are no longer pushed below the menu bar.\n- Finder: Enter rename, drag-select in list view and right-click in columns fixed.\n- More stable: no more freezes when the PC is busy, and no black screen if startup fails.\n- First start asks once for administrator permission (Alt+Tab over admin windows).",
+  "assets": [
+    {
+      "name": "WacOS-build-70.zip",
+      "browser_download_url": "https://gitlab.com/renzyx/WacOS/-/raw/downloads/WacOS-build-70.zip",
+      "digest": "sha256:9b6aead604cbd6179c766096ca715e46aac5f72629399236b31d9f96b812a293",
+      "size": 214886465
+    }
+  ]
+}
